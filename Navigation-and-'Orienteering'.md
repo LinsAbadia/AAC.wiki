@@ -5,7 +5,7 @@ So far seven screens/pages are planned for 'simplicity':
   4.  Process -  Import???
   5.  Output  -  Partner
   6.  Output  -  Pattern
-  7   Output  -  Participation 
+  7.   Output  -  Participation 
 
 For 'consistency', there should always be three sections:
   1.  Navigation 'Banner' (Top)
