@@ -9,5 +9,10 @@ So far seven screens/pages are planned for 'simplicity':
 
 For 'consistency', there should always be three sections:
   1.  Navigation 'Banner' (Top)
+
+        -  
+        -
+        -   
+
   2.  Main Content (Middle)
   3.  Function 'Shortcut' (Bottom)
